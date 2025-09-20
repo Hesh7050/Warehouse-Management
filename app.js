@@ -1,20 +1,22 @@
-
-// pas -mbKwOXQbkynJnMKA
-
-
 const express = require("express");
 const mongoose = require("mongoose");
+const inventoryRoutes = require("./Route/inventoryRoute");
 
 const app = express();
 
-//Middleware
-app.use("/", (req, res, next) => {
-    res.send("It is working");
-});
+// Parse JSON request bodies
+app.use(express.json());
 
-mongoose.connect("mongodb+srv://Admin:mbKwOXQbkynJnMKA@cluster0.ebnqc1t.mongodb.net/")
-.then(()=>console.log("Connected to MongoDB"))
-.then(()=>{
-    app.listen(5000);
-})
-.catch((err)=> console.log((err)));
+// Routes
+app.use("/inventory", inventoryRoutes);
+
+// DB connect + start server
+mongoose.connect(
+  "mongodb+srv://Admin:mbKwOXQbkynJnMKA@cluster0.ebnqc1t.mongodb.net/",
+  { useNewUrlParser: true, useUnifiedTopology: true }
+).then(() => {
+  console.log("✅ Connected to MongoDB");
+  app.listen(5000, () => console.log("🚀 Server running on http://localhost:5000"));
+}).catch(err => {
+  console.error("❌ MongoDB connection error:", err);
+});
