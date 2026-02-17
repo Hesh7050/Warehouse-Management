@@ -1,0 +1,152 @@
+/* Page background wrapper */
+.update-delivery-page {
+  display: flex;
+  align-items: center;
+  justify-content: center;   
+  min-height: 100vh;
+  background: #f4f6f9;
+  padding: 40px 20px;
+  margin-left: 220px;   /* offset for sidebar */
+  box-sizing: border-box;
+}
+
+/* Card form */
+.update-delivery-form {
+  background: #fff;
+  padding: 40px 45px;
+  border-radius: 14px;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.08);
+  width: 100%;
+  max-width: 650px;
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+  border-top: 5px solid #16a34a; /* ✅ Green accent for update */
+  margin: 0 auto;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.update-delivery-form:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 24px rgba(0, 0, 0, 0.12);
+}
+
+/* Heading inside form */
+.update-delivery-form h2 {
+  font-size: 2rem;
+  font-weight: 800;
+  text-align: center;
+  margin-bottom: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  color: #1e293b;
+}
+
+.update-delivery-form h2::before {
+  content: "✏️"; /* pencil icon for update */
+  font-size: 1.8rem;
+  color: #16a34a;
+}
+
+/* Label styling */
+.update-delivery-form label {
+  font-weight: 600;
+  color: #334155;
+  margin-bottom: 6px;
+  display: block;
+  font-size: 0.95rem;
+}
+
+/* Input + select + textarea */
+.update-delivery-form input,
+.update-delivery-form select,
+.update-delivery-form textarea {
+  width: 100%;
+  padding: 12px 14px;
+  border: 1px solid #cbd5e1;
+  border-radius: 8px;
+  font-size: 0.95rem;
+  background: #f9fafb;
+  transition: all 0.25s ease;
+  resize: none;
+}
+
+.update-delivery-form input:focus,
+.update-delivery-form select:focus,
+.update-delivery-form textarea:focus {
+  border-color: #16a34a;
+  background: #fff;
+  box-shadow: 0 0 0 3px rgba(22, 163, 74, 0.25);
+  outline: none;
+}
+
+/* Buttons */
+.update-delivery-form button {
+  padding: 12px 20px;
+  border: none;
+  border-radius: 8px;
+  font-size: 1rem;
+  font-weight: 700;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+/* Update button */
+.update-delivery-form button[type="submit"] {
+  background: #16a34a;
+  color: #fff;
+  margin-top: 20px;
+}
+
+.update-delivery-form button[type="submit"]:hover {
+  background: #15803d;
+  transform: translateY(-2px);
+  box-shadow: 0 6px 14px rgba(22, 163, 74, 0.25);
+}
+
+/* Cancel button */
+.update-delivery-form button[type="button"] {
+  background: #dc2626;
+  color: #fff;
+  margin-top: 20px;
+}
+
+.update-delivery-form button[type="button"]:hover {
+  background: #b91c1c;
+  transform: translateY(-2px);
+  box-shadow: 0 6px 14px rgba(220, 38, 38, 0.25);
+}
+
+/* Success + Error messages */
+.update-delivery-form p {
+  text-align: center;
+  font-size: 0.95rem;
+  font-weight: 600;
+  margin-top: 10px;
+}
+
+.update-delivery-form p.success {
+  color: #16a34a;
+}
+
+.update-delivery-form p.error {
+  color: #dc2626;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .update-delivery-page {
+    margin-left: 0;
+    padding: 20px;
+  }
+
+  .update-delivery-form {
+    padding: 25px 20px;
+  }
+
+  .update-delivery-form h2 {
+    font-size: 1.6rem;
+  }
+}

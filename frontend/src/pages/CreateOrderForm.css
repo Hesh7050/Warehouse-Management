@@ -1,0 +1,340 @@
+/* ===============================
+   Create Order Form Styling
+   =============================== */
+
+.order-form-wrapper {
+  max-width: 900px;
+  margin: 2rem auto;
+  padding: 2rem;
+  background: #e0f2fe; /* 🌊 Light Blue Background */
+  border-radius: 16px;
+  box-shadow: 0 6px 24px rgba(0, 0, 0, 0.08);
+  font-family: "Segoe UI", Roboto, sans-serif;
+}
+
+.order-form-title {
+  font-size: 2rem;
+  font-weight: 700;
+  color: #1e3a8a; /* Dark Blue for contrast */
+  margin-bottom: 1.5rem;
+  text-align: center;
+}
+
+.order-banner {
+  padding: 0.75rem 1rem;
+  border-radius: 8px;
+  font-weight: 600;
+  text-align: center;
+  margin-bottom: 1rem;
+  font-size: 0.95rem;
+}
+
+.order-banner.success {
+  background: #d1fae5;
+  color: #065f46;
+  border-left: 6px solid #10b981;
+}
+
+.order-banner.error {
+  background: #fee2e2;
+  color: #b91c1c;
+  border-left: 6px solid #ef4444;
+}
+
+.order-form {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.order-section,
+.order-subsection {
+  display: flex;
+  flex-direction: column;
+}
+
+.order-section label {
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: #1e3a8a;
+  margin-bottom: 0.4rem;
+}
+
+.order-section input,
+.order-section select,
+.order-section textarea,
+.order-item-form input,
+.order-item-form select {
+  padding: 0.65rem 0.85rem;
+  border: 1px solid #93c5fd; /* light blue border */
+  border-radius: 8px;
+  font-size: 0.9rem;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.order-section input:focus,
+.order-section select:focus,
+.order-section textarea:focus,
+.order-item-form input:focus,
+.order-item-form select:focus {
+  border-color: #2563eb;
+  box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.25);
+  outline: none;
+}
+
+.order-subsection h2 {
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: #1e3a8a;
+  margin-bottom: 0.75rem;
+}
+
+/* Delivery Address Section */
+.delivery-address-section {
+  background: #f0f9ff; /* pale blue box */
+  padding: 1rem;
+  border: 1px solid #93c5fd;
+  border-radius: 12px;
+}
+
+.delivery-address-section h2 {
+  margin-bottom: 1rem;
+  font-size: 1.2rem;
+  font-weight: 700;
+  color: #1e3a8a;
+}
+
+.delivery-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1rem;
+}
+
+.delivery-field {
+  display: flex;
+  flex-direction: column;
+}
+
+.delivery-field label {
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: #1e3a8a;
+  margin-bottom: 0.25rem;
+}
+
+.delivery-field input,
+.delivery-field select {
+  padding: 0.65rem 0.85rem;
+  border: 1px solid #93c5fd;
+  border-radius: 8px;
+  font-size: 0.9rem;
+}
+
+.delivery-field input:focus,
+.delivery-field select:focus {
+  border-color: #2563eb;
+  box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.25);
+  outline: none;
+}
+
+.delivery-field.full-width {
+  grid-column: span 2;
+}
+
+/* Order Items */
+.order-item-form {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  align-items: center;
+  margin-bottom: 0.75rem;
+  background: #f0f9ff;
+  padding: 0.75rem;
+  border-radius: 10px;
+  border: 1px solid #93c5fd;
+}
+
+.order-item-form input,
+.order-item-form select {
+  flex: 1 1 120px;
+}
+
+.btn-add {
+  background: #2563eb;
+  color: white;
+  padding: 0.6rem 1.25rem;
+  border-radius: 8px;
+  font-size: 0.9rem;
+  font-weight: 600;
+  border: none;
+  cursor: pointer;
+  transition: background 0.2s ease, transform 0.1s ease;
+}
+.btn-add:hover {
+  background: #1d4ed8;
+  transform: scale(1.02);
+}
+
+.btn-remove {
+  background: #fee2e2;
+  color: #b91c1c;
+  padding: 0.5rem 1rem;
+  border-radius: 8px;
+  font-size: 0.85rem;
+  font-weight: 600;
+  border: none;
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+.btn-remove:hover {
+  background: #fca5a5;
+}
+
+/* Available Items */
+.available-items-section {
+  margin-top: 1rem;
+}
+
+.available-items-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(160px, 1fr));
+  gap: 1rem;
+}
+
+.item-card {
+  background: #ffffff;
+  border: 1px solid #93c5fd;
+  border-radius: 12px;
+  padding: 1rem;
+  text-align: center;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  position: relative;
+}
+.item-card:hover {
+  background: #f0f9ff;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+.item-selected {
+  border-color: #2563eb;
+  box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.25);
+}
+.item-name {
+  font-weight: 600;
+  font-size: 0.95rem;
+  color: #1e3a8a;
+}
+.item-price {
+  font-size: 0.85rem;
+  color: #1f2937;
+}
+.item-badge {
+  position: absolute;
+  top: 0.6rem;
+  right: 0.6rem;
+  background: #2563eb;
+  color: white;
+  font-size: 0.65rem;
+  font-weight: 700;
+  padding: 0.25rem 0.6rem;
+  border-radius: 999px;
+}
+
+/* Summary */
+.order-summary {
+  background: #f0f9ff;
+  padding: 1rem;
+  border: 1px solid #93c5fd;
+  border-radius: 12px;
+  font-size: 0.95rem;
+  color: #1e3a8a;
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+}
+
+/* Sticky Footer Buttons */
+.order-actions {
+  position: sticky;
+  bottom: 0;
+  background: #e0f2fe;
+  padding: 1rem 0;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+  border-top: 1px solid #bfdbfe;
+  z-index: 10;
+  box-shadow: 0 -2px 6px rgba(0, 0, 0, 0.05);
+}
+
+.btn-submit,
+.btn-cancel {
+  width: 180px;
+  height: 44px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 8px;
+  font-size: 0.95rem;
+  font-weight: 600;
+  border: none;
+  cursor: pointer;
+  transition: background 0.2s ease, transform 0.1s ease;
+}
+
+.btn-cancel {
+  background: #ef4444;
+  color: #fff;
+}
+.btn-cancel:hover {
+  background: #dc2626;
+  transform: scale(1.03);
+}
+
+.btn-submit {
+  background: #10b981;
+  color: #fff;
+}
+.btn-submit:hover {
+  background: #059669;
+  transform: scale(1.03);
+}
+
+/* ===============================
+   Light Blue Table Styling
+   =============================== */
+
+.order-items-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 1rem;
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+}
+
+.order-items-table th {
+  background: #bae6fd; /* light blue header */
+  color: #1e3a8a;
+  padding: 0.75rem;
+  text-align: left;
+  font-size: 0.9rem;
+  font-weight: 700;
+}
+
+.order-items-table td {
+  padding: 0.75rem;
+  font-size: 0.9rem;
+  color: #1f2937;
+  border-bottom: 1px solid #93c5fd;
+}
+
+.order-items-table tr:nth-child(even) {
+  background: #f0f9ff; /* light blue row alt */
+}
+
+.order-items-table tr:hover {
+  background: #dbeafe; /* hover highlight */
+}

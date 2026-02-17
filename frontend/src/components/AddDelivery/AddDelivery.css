@@ -1,0 +1,135 @@
+/* Page background */
+.add-delivery-page {
+  display: flex;
+  align-items: center;       
+  justify-content: center;   
+  min-height: 100vh;
+  background: #f4f6f9;
+  padding: 40px 20px;
+  margin-left: 220px;   /* space for sidebar */
+  box-sizing: border-box;
+}
+
+/* Card form */
+.add-delivery-form form {
+  background: #fff;
+  padding: 40px 45px;
+  border-radius: 14px;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.08);
+  width: 100%;
+  max-width: 650px;
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+  border-top: 5px solid #2563eb;
+  margin: 0 auto;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.add-delivery-form form:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 24px rgba(0, 0, 0, 0.12);
+}
+
+/* Topic/Heading inside form */
+.add-delivery-form h2 {
+  font-size: 2rem;
+  font-weight: 800;
+  text-align: center;
+  margin-bottom: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  color: #1e293b;
+}
+
+.add-delivery-form h2::before {
+  content: "➕"; /* plus icon */
+  font-size: 1.8rem;
+  color: #2563eb;
+}
+
+/* Label styling */
+.add-delivery-form label {
+  font-weight: 600;
+  color: #334155;
+  margin-bottom: 6px;
+  display: block;
+  font-size: 0.95rem;
+}
+
+/* Input + select + textarea */
+.add-delivery-form input,
+.add-delivery-form select,
+.add-delivery-form textarea {
+  width: 100%;
+  padding: 12px 14px;
+  border: 1px solid #cbd5e1;
+  border-radius: 8px;
+  font-size: 0.95rem;
+  background: #f9fafb;
+  transition: all 0.25s ease;
+  resize: none;
+}
+
+.add-delivery-form input:focus,
+.add-delivery-form select:focus,
+.add-delivery-form textarea:focus {
+  border-color: #2563eb;
+  background: #fff;
+  box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.25);
+  outline: none;
+}
+
+/* Button */
+.add-delivery-form button {
+  margin-top: 10px;
+  background: #2563eb;
+  color: #fff;
+  padding: 14px;
+  border: none;
+  border-radius: 8px;
+  font-size: 1rem;
+  font-weight: 700;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.add-delivery-form button:hover {
+  background: #1d4ed8;
+  transform: translateY(-2px);
+  box-shadow: 0 6px 14px rgba(29, 78, 216, 0.25);
+}
+
+/* Success + Error messages */
+.add-delivery-form p {
+  text-align: center;
+  font-size: 0.95rem;
+  font-weight: 600;
+  margin-top: 5px;
+}
+
+.add-delivery-form p.success {
+  color: #16a34a;
+}
+
+.add-delivery-form p.error {
+  color: #dc2626;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .add-delivery-page {
+    margin-left: 0; /* remove sidebar offset on small screens */
+    padding: 20px;
+  }
+
+  .add-delivery-form form {
+    padding: 25px 20px;
+  }
+
+  .add-delivery-form h2 {
+    font-size: 1.6rem;
+  }
+}

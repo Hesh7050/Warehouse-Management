@@ -1,0 +1,264 @@
+/* === Layout with Sidebar === */
+.clothing-layout {
+  display: flex;
+  min-height: 100vh;
+  background-color: #f9fafb;
+}
+
+/* Sidebar */
+.clothing-sidebar {
+  width: 240px;
+  background-color: #1e3a8a; /* Blue theme */
+  color: #fff;
+  padding: 1.5rem 1rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.clothing-sidebar h2 {
+  font-size: 1.25rem;
+  font-weight: 700;
+  margin-bottom: 1rem;
+}
+
+.clothing-sidebar ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.clothing-sidebar li {
+  margin: 0.75rem 0;
+}
+
+.clothing-sidebar a {
+  color: #fff;
+  text-decoration: none;
+  font-size: 0.95rem;
+  font-weight: 500;
+  transition: color 0.2s ease;
+}
+
+.clothing-sidebar a:hover {
+  color: #facc15; /* yellow hover */
+}
+
+/* Main Content */
+.clothing-main {
+  flex: 1;
+  padding: 2rem;
+}
+
+/* === Header === */
+.clothing-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 1rem;
+  margin-bottom: 2rem;
+}
+
+.clothing-title {
+  font-size: 1.875rem;
+  font-weight: 700;
+  color: #1f2937;
+}
+
+/* === Create Button === */
+.btn-create {
+  background: linear-gradient(to right, #4f46e5, #6366f1);
+  color: white;
+  padding: 0.5rem 1.25rem;
+  border-radius: 0.5rem;
+  font-weight: 500;
+  text-decoration: none;
+  transition: background 0.2s ease;
+}
+
+.btn-create:hover {
+  background: linear-gradient(to right, #4338ca, #4f46e5);
+}
+
+/* === Migration Banner === */
+.clothing-banner {
+  padding: 1rem;
+  border-radius: 0.5rem;
+  margin-bottom: 1.5rem;
+  font-weight: 500;
+}
+
+.banner-success {
+  background-color: #d1fae5;
+  color: #065f46;
+  border-left: 4px solid #10b981;
+}
+
+.banner-error {
+  background-color: #fee2e2;
+  color: #b91c1c;
+  border-left: 4px solid #ef4444;
+}
+
+/* === Error === */
+.clothing-error {
+  background-color: #fee2e2;
+  border-left: 4px solid #ef4444;
+  color: #b91c1c;
+  padding: 1rem;
+  margin-bottom: 1.5rem;
+  border-radius: 0.5rem;
+}
+
+/* === Empty State === */
+.clothing-empty {
+  text-align: center;
+  padding: 2rem;
+  background-color: #f9fafb;
+  border: 1px solid #e5e7eb;
+  border-radius: 0.75rem;
+}
+
+.btn-create-small {
+  display: inline-block;
+  margin-top: 1rem;
+  background-color: #4f46e5;
+  color: white;
+  padding: 0.5rem 1rem;
+  border-radius: 0.375rem;
+  font-size: 0.875rem;
+  font-weight: 500;
+  text-decoration: none;
+  transition: background-color 0.2s ease;
+}
+
+.btn-create-small:hover {
+  background-color: #4338ca;
+}
+
+/* === Filters === */
+.clothing-filters {
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+  margin-bottom: 1.5rem;
+  flex-wrap: wrap;
+}
+
+.clothing-search input {
+  padding: 0.5rem 0.75rem;
+  border: 1px solid #d1d5db;
+  border-radius: 0.375rem;
+  font-size: 0.875rem;
+  width: 100%;
+  max-width: 300px;
+}
+
+.clothing-category select {
+  padding: 0.5rem 0.75rem;
+  border: 1px solid #d1d5db;
+  border-radius: 0.375rem;
+  font-size: 0.875rem;
+  width: 100%;
+  max-width: 200px;
+}
+
+/* === Table === */
+.clothing-table-wrapper {
+  overflow-x: auto;
+}
+
+.clothing-table {
+  width: 100%;
+  border-collapse: collapse;
+  background-color: white;
+  border: 1px solid #e5e7eb;
+  border-radius: 0.5rem;
+  overflow: hidden;
+}
+
+.clothing-table th,
+.clothing-table td {
+  padding: 0.75rem 1rem;
+  text-align: left;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+.clothing-table th {
+  background-color: #f3f4f6;
+  font-size: 0.875rem;
+  font-weight: 600;
+  color: #374151;
+}
+
+.clothing-table td {
+  font-size: 0.875rem;
+  color: #1f2937;
+}
+
+/* === Stock Indicator === */
+.stock-indicator {
+  font-weight: 500;
+  font-size: 0.875rem;
+  padding: 0.25rem 0.5rem;
+  border-radius: 0.375rem;
+}
+
+.stock-green {
+  background-color: #d1fae5;
+  color: #065f46;
+}
+
+.stock-red {
+  background-color: #fee2e2;
+  color: #b91c1c;
+}
+
+/* === Buttons === */
+.btn-edit,
+.btn-delete {
+  padding: 0.375rem 0.75rem;
+  font-size: 0.75rem;
+  font-weight: 500;
+  border-radius: 0.375rem;
+  margin-right: 0.5rem;
+  text-decoration: none;
+  transition: background-color 0.2s ease;
+}
+
+.btn-edit {
+  background-color: #e0f2fe;
+  color: #0369a1;
+}
+
+.btn-edit:hover {
+  background-color: #bae6fd;
+}
+
+.btn-delete {
+  background-color: #fee2e2;
+  color: #b91c1c;
+  border: none;
+  cursor: pointer;
+}
+
+.btn-delete:hover {
+  background-color: #fecaca;
+}
+
+.btn-view {
+  background-color: #e0f2fe;
+  color: #0369a1;
+  padding: 0.375rem 0.75rem;
+  border-radius: 0.375rem;
+  font-size: 0.75rem;
+  font-weight: 500;
+  margin-right: 0.5rem;
+  text-decoration: none;
+  display: inline-block;
+}
+
+.btn-view:hover {
+  background-color: #bae6fd;
+}

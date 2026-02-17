@@ -1,0 +1,135 @@
+/* Layout */
+.om-navbar {
+  position: fixed;
+  top: 0;
+  width: 100%;
+  z-index: 30;
+  transition: all 0.3s ease;
+}
+
+.om-navbar-container {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 0 1rem;
+}
+
+.om-navbar-inner {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  height: 4rem;
+}
+
+/* Scroll styles */
+.om-navbar-default {
+  background-color: #1d4ed8;
+  color: white;
+}
+
+.om-navbar-scrolled {
+  background-color: white;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+}
+
+/* Logo */
+.om-navbar-logo {
+  font-size: 1.25rem;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+.om-text-white {
+  color: white;
+}
+
+.om-text-blue {
+  color: #2563eb;
+}
+
+.om-text-dark {
+  color: #374151;
+}
+
+/* Links */
+.om-navbar-links {
+  display: flex;
+  gap: 1rem;
+  margin-left: 2rem;
+}
+
+.om-navbar-link {
+  padding: 0.5rem 0.75rem;
+  border-radius: 0.375rem;
+  font-size: 0.875rem;
+  font-weight: 500;
+  text-decoration: none;
+  transition: background-color 0.2s ease;
+}
+
+.om-link-default {
+  color: white;
+}
+
+.om-link-default:hover {
+  background-color: #1e40af;
+}
+
+.om-link-active {
+  background-color: #e0f2fe;
+  color: #2563eb;
+}
+
+/* Date */
+.om-navbar-date {
+  font-size: 0.875rem;
+  font-weight: 500;
+}
+
+/* Mobile visibility */
+.om-mobile-only {
+  display: block;
+}
+
+.om-desktop-only {
+  display: none;
+}
+
+@media (min-width: 768px) {
+  .om-mobile-only {
+    display: none;
+  }
+  .om-desktop-only {
+    display: flex;
+  }
+}
+
+/* Mobile menu */
+.om-mobile-menu {
+  display: flex;
+  flex-direction: column;
+  padding: 1rem;
+}
+
+.om-mobile-menu-default {
+  background-color: #1d4ed8;
+}
+
+.om-mobile-menu-scrolled {
+  background-color: white;
+}
+
+.om-mobile-link {
+  padding: 0.5rem 0.75rem;
+  border-radius: 0.375rem;
+  font-size: 1rem;
+  font-weight: 500;
+  text-decoration: none;
+  margin-bottom: 0.5rem;
+}
+
+.om-menu-button {
+  background: none;
+  border: none;
+  font-size: 1.5rem;
+  cursor: pointer;
+}

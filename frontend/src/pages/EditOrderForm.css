@@ -1,0 +1,254 @@
+/* ===============================
+   Edit Order Form Styling
+   =============================== */
+
+/* === Wrapper === */
+.edit-form-wrapper {
+  max-width: 900px;
+  margin: 2rem auto;
+  padding: 2rem 1.5rem;
+  background: #e0f2fe; /* 🌊 Light Blue Background */
+  border-radius: 0.75rem;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.08);
+  font-family: "Segoe UI", Roboto, sans-serif;
+}
+
+/* === Title === */
+.edit-form-title {
+  font-size: 2rem;
+  font-weight: 700;
+  color: #1e3a8a; /* Dark Blue */
+  margin-bottom: 1.5rem;
+  text-align: center;
+}
+
+/* === Banner Messages === */
+.edit-banner {
+  padding: 1rem;
+  border-radius: 0.5rem;
+  margin-bottom: 1.5rem;
+  font-weight: 500;
+  text-align: center;
+  animation: fadeIn 0.5s ease;
+}
+
+.edit-banner.success {
+  background-color: #d1fae5;
+  color: #065f46;
+  border-left: 4px solid #10b981;
+}
+
+.edit-banner.error {
+  background-color: #fee2e2;
+  color: #b91c1c;
+  border-left: 4px solid #ef4444;
+}
+
+/* === Loading State === */
+.edit-loading {
+  text-align: center;
+  font-size: 1.1rem;
+  color: #4b5563;
+  padding: 2rem;
+}
+
+/* === Form Layout === */
+.edit-form {
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+}
+
+/* === Sections === */
+.edit-section {
+  display: flex;
+  flex-direction: column;
+}
+
+.edit-section label {
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: #1e3a8a; /* Blue label */
+  margin-bottom: 0.35rem;
+}
+
+.edit-section input,
+.edit-section select {
+  padding: 0.6rem 0.75rem;
+  border: 1px solid #93c5fd; /* light blue border */
+  border-radius: 0.5rem;
+  font-size: 0.9rem;
+  transition: border 0.2s ease, box-shadow 0.2s ease;
+}
+
+.edit-section input:focus,
+.edit-section select:focus {
+  border-color: #2563eb;
+  box-shadow: 0 0 0 2px rgba(37, 99, 235, 0.25);
+}
+
+/* === Readonly field === */
+.readonly-input {
+  background-color: #f3f4f6;
+  cursor: not-allowed;
+}
+
+/* === Subsections === */
+.edit-subsection {
+  margin-top: 1.25rem;
+  background: #f0f9ff; /* pale blue */
+  padding: 1rem;
+  border: 1px solid #93c5fd;
+  border-radius: 0.75rem;
+}
+
+.edit-subsection h2 {
+  font-size: 1.15rem;
+  font-weight: 600;
+  color: #1e3a8a;
+  margin-bottom: 0.75rem;
+}
+
+.edit-subsection input {
+  padding: 0.6rem;
+  border: 1px solid #93c5fd;
+  border-radius: 0.5rem;
+  font-size: 0.9rem;
+  margin-bottom: 0.5rem;
+  width: 100%;
+}
+
+/* === Order Items Form === */
+.edit-item-form {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  margin-bottom: 1rem;
+  background: #f0f9ff;
+  padding: 0.75rem;
+  border: 1px solid #93c5fd;
+  border-radius: 0.5rem;
+}
+
+.edit-item-form input {
+  flex: 1 1 120px;
+  padding: 0.6rem;
+  border: 1px solid #93c5fd;
+  border-radius: 0.5rem;
+  font-size: 0.85rem;
+}
+
+/* Add Button */
+.btn-add {
+  background: #2563eb;
+  color: white;
+  padding: 0.5rem 1rem;
+  border-radius: 0.5rem;
+  font-size: 0.85rem;
+  font-weight: 500;
+  border: none;
+  cursor: pointer;
+  transition: transform 0.2s ease, background 0.2s ease;
+}
+
+.btn-add:hover {
+  transform: scale(1.05);
+  background: #1d4ed8;
+}
+
+/* === Items Table === */
+.edit-items-table {
+  width: 100%;
+  border-collapse: collapse;
+  border: 1px solid #93c5fd;
+  border-radius: 0.5rem;
+  overflow: hidden;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.05);
+  margin-top: 1rem;
+}
+
+.edit-items-table th,
+.edit-items-table td {
+  padding: 0.75rem 1rem;
+  text-align: left;
+  border-bottom: 1px solid #bfdbfe;
+}
+
+.edit-items-table th {
+  background-color: #bae6fd; /* light blue header */
+  font-size: 0.875rem;
+  font-weight: 600;
+  color: #1e3a8a;
+}
+
+.edit-items-table tr:nth-child(even) {
+  background-color: #f0f9ff;
+}
+
+.edit-items-table tbody tr:hover {
+  background-color: #dbeafe;
+  transition: background 0.2s ease;
+}
+
+.edit-items-table td {
+  font-size: 0.875rem;
+  color: #1f2937;
+}
+
+/* Remove Button */
+.btn-remove {
+  background-color: #fee2e2;
+  color: #b91c1c;
+  padding: 0.4rem 0.75rem;
+  border-radius: 0.4rem;
+  font-size: 0.75rem;
+  font-weight: 500;
+  border: none;
+  cursor: pointer;
+  transition: background 0.2s ease, transform 0.2s ease;
+}
+
+.btn-remove:hover {
+  background-color: #fca5a5;
+  transform: scale(1.05);
+}
+
+/* === Summary Section === */
+.edit-summary {
+  background-color: #f0f9ff;
+  padding: 1rem;
+  border: 1px solid #93c5fd;
+  border-radius: 0.75rem;
+  font-size: 0.9rem;
+  color: #1e3a8a;
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+  margin-top: 1rem;
+  box-shadow: inset 0 1px 2px rgba(0,0,0,0.05);
+}
+
+/* === Submit Button === */
+.btn-submit {
+  background: #10b981;
+  color: white;
+  padding: 0.75rem 1.25rem;
+  border-radius: 0.5rem;
+  font-size: 1rem;
+  font-weight: 600;
+  border: none;
+  cursor: pointer;
+  margin-top: 1.5rem;
+  transition: transform 0.2s ease, background 0.2s ease;
+}
+
+.btn-submit:hover {
+  transform: scale(1.05);
+  background: #059669;
+}
+
+/* === Animations === */
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(-5px); }
+  to { opacity: 1; transform: translateY(0); }
+}

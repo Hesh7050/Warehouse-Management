@@ -1,0 +1,369 @@
+/* ===============================
+   Add Clothing Item Form Styling
+   =============================== */
+
+/* ========== Layout with Sidebar ========== */
+.clothing-layout {
+  display: flex;
+  min-height: 100vh;
+  background: #f9fafb;
+}
+
+/* Sidebar */
+.clothing-sidebar {
+  width: 240px;
+  background: #1f2937; /* dark gray */
+  color: white;
+  padding: 1.5rem 1rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.clothing-sidebar h2 {
+  font-size: 1.25rem;
+  font-weight: 700;
+  margin-bottom: 1rem;
+}
+
+.clothing-sidebar ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.clothing-sidebar li {
+  margin-bottom: 0.75rem;
+}
+
+.clothing-sidebar a {
+  color: #e5e7eb;
+  text-decoration: none;
+  font-size: 0.95rem;
+  padding: 0.5rem 0.75rem;
+  border-radius: 0.375rem;
+  display: block;
+  transition: background 0.2s ease;
+}
+
+.clothing-sidebar a:hover {
+  background: #374151;
+  color: white;
+}
+
+/* Main content area */
+.clothing-main {
+  flex: 1;
+  padding: 2rem;
+  background: #f9fafb;
+}
+
+/* ========== Form Styles ========== */
+
+/* Wrapper */
+.form-wrapper {
+  max-width: 768px;
+  margin: 0 auto;
+  padding: 2rem 1.5rem;
+  background: #e0f2fe; /* 🌊 Light Blue Background */
+  border-radius: 0.75rem;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.08);
+  font-family: "Segoe UI", Roboto, sans-serif;
+}
+
+/* Top navigation (Back button above title) */
+.top-nav {
+  display: flex;
+  justify-content: flex-start;
+  margin-bottom: 0.75rem;
+}
+
+.btn-back {
+  background: #3b82f6;
+  color: white;
+  padding: 0.5rem 1rem;
+  border-radius: 0.375rem;
+  font-size: 0.875rem;
+  font-weight: 500;
+  border: none;
+  cursor: pointer;
+  transition: background 0.2s ease-in-out;
+}
+
+.btn-back:hover {
+  background: #2563eb;
+}
+
+/* Title */
+.form-title {
+  font-size: 1.875rem;
+  font-weight: 700;
+  color: #1e3a8a; /* Dark Blue */
+  text-align: left;
+  margin-bottom: 1.5rem;
+}
+
+/* Banner */
+.form-banner {
+  padding: 1rem;
+  border-radius: 0.5rem;
+  margin-bottom: 1.5rem;
+  font-weight: 500;
+  text-align: center;
+}
+
+.form-banner.success {
+  background-color: #d1fae5;
+  color: #065f46;
+  border-left: 4px solid #10b981;
+}
+
+.form-banner.error {
+  background-color: #fee2e2;
+  color: #b91c1c;
+  border-left: 4px solid #ef4444;
+}
+
+/* Form */
+.form-content {
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+}
+
+/* Section */
+.form-section {
+  display: flex;
+  flex-direction: column;
+}
+
+.form-section label {
+  font-size: 0.875rem;
+  font-weight: 600;
+  color: #1e3a8a;
+  margin-bottom: 0.25rem;
+}
+
+/* Inputs, textarea, select */
+.form-section input,
+.form-section textarea,
+.form-section select {
+  padding: 0.5rem 0.75rem;
+  border: 1px solid #93c5fd; /* light blue border */
+  border-radius: 0.375rem;
+  font-size: 0.875rem;
+  width: 100%;
+  box-sizing: border-box;
+  background-color: #fff;
+  transition: border 0.2s ease, box-shadow 0.2s ease;
+}
+
+.form-section input:focus,
+.form-section textarea:focus,
+.form-section select:focus {
+  outline: none;
+  border-color: #2563eb;
+  box-shadow: 0 0 0 2px rgba(37, 99, 235, 0.25);
+}
+
+/* Subsection */
+.form-subsection {
+  margin-top: 1rem;
+  background: #f0f9ff;
+  padding: 1rem;
+  border: 1px solid #93c5fd;
+  border-radius: 0.5rem;
+}
+
+.form-subsection h2 {
+  font-size: 1.125rem;
+  font-weight: 600;
+  color: #1e3a8a;
+  margin-bottom: 0.75rem;
+}
+
+/* Material Row */
+.material-row {
+  display: flex;
+  gap: 0.5rem;
+  margin-bottom: 0.5rem;
+}
+
+.material-row input {
+  flex: 1;
+  padding: 0.5rem;
+  border: 1px solid #93c5fd;
+  border-radius: 0.375rem;
+  font-size: 0.875rem;
+}
+
+/* Buttons */
+.btn-add,
+.btn-remove {
+  padding: 0.5rem 1rem;
+  font-size: 0.875rem;
+  font-weight: 600;
+  border-radius: 0.375rem;
+  border: none;
+  cursor: pointer;
+  transition: background-color 0.2s ease, transform 0.1s ease;
+}
+
+.btn-add {
+  background-color: #2563eb;
+  color: white;
+  margin-top: 0.5rem;
+}
+
+.btn-add:hover {
+  background-color: #1d4ed8;
+  transform: scale(1.03);
+}
+
+.btn-remove {
+  background-color: #fee2e2;
+  color: #b91c1c;
+}
+
+.btn-remove:hover {
+  background-color: #fca5a5;
+}
+
+/* Size Selector */
+.size-selector {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-top: 0.5rem;
+}
+
+.size-chip {
+  padding: 0.5rem 0.75rem;
+  border-radius: 0.375rem;
+  font-size: 0.875rem;
+  background-color: #f3f4f6;
+  color: #374151;
+  border: 1px solid #d1d5db;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.size-chip:hover {
+  background-color: #e5e7eb;
+}
+
+.size-chip.selected {
+  background-color: #3b82f6;
+  color: white;
+  border-color: #2563eb;
+}
+
+.size-helper {
+  margin-top: 0.25rem;
+  font-size: 0.75rem;
+  color: #6b7280;
+}
+
+/* Color Chips */
+.color-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-top: 0.5rem;
+}
+
+.color-chip {
+  background-color: #e5e7eb;
+  color: #1f2937;
+  padding: 0.25rem 0.75rem;
+  border-radius: 9999px;
+  font-size: 0.75rem;
+}
+
+/* Toggle switch */
+.toggle-label {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-size: 0.875rem;
+  font-weight: 600;
+  color: #1e3a8a;
+  cursor: pointer;
+  position: relative;
+}
+
+.toggle-input {
+  opacity: 0;
+  width: 0;
+  height: 0;
+}
+
+.toggle-slider {
+  position: relative;
+  width: 40px;
+  height: 20px;
+  background: #d1d5db;
+  border-radius: 20px;
+  transition: background 0.3s;
+}
+
+.toggle-slider::after {
+  content: "";
+  position: absolute;
+  top: 2px;
+  left: 2px;
+  width: 16px;
+  height: 16px;
+  border-radius: 50%;
+  background: white;
+  transition: transform 0.3s;
+  box-shadow: 0 0 0 2px #00000033;
+}
+
+.toggle-input:checked + .toggle-slider {
+  background: #3b82f6;
+}
+
+.toggle-input:checked + .toggle-slider::after {
+  transform: translateX(20px);
+}
+
+/* Actions */
+.form-actions {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 2rem;
+}
+
+.btn-cancel {
+  background-color: #e5e7eb;
+  color: #374151;
+  padding: 0.6rem 1.25rem;
+  font-size: 0.9rem;
+  font-weight: 600;
+  border-radius: 0.375rem;
+  border: none;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+.btn-cancel:hover {
+  background-color: #d1d5db;
+}
+
+.btn-submit {
+  background-color: #10b981;
+  color: white;
+  padding: 0.6rem 1.25rem;
+  font-size: 0.9rem;
+  font-weight: 600;
+  border-radius: 0.375rem;
+  border: none;
+  cursor: pointer;
+  transition: background-color 0.2s ease, transform 0.1s ease;
+}
+
+.btn-submit:hover {
+  background-color: #059669;
+  transform: scale(1.03);
+}

@@ -1,0 +1,227 @@
+.page { 
+  padding: 20px; 
+  min-height: 100vh; 
+  background: #f9fafb; 
+}
+
+.page h1 { 
+  margin-bottom: 16px; 
+  color:#111827; 
+  font-size: 24px;
+  font-weight: 700;
+}
+
+/* KPI cards */
+.kpis { 
+  display:flex; 
+  gap:16px; 
+  flex-wrap:wrap; 
+  margin-bottom:20px; 
+}
+
+.kpi  { 
+  flex:1 1 220px; 
+  background:#fff; 
+  border-radius:12px; 
+  padding:20px; 
+  text-align:center; 
+  box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+  transition: transform 0.2s;
+}
+.kpi:hover { 
+  transform: translateY(-4px); 
+}
+
+.kpi h3 { 
+  color:#374151; 
+  font-size:15px; 
+  margin:6px 0 8px; 
+}
+
+.kpi .num { 
+  font-weight:700; 
+  font-size:28px; 
+  margin-top:4px;
+}
+
+.kpi .icon {
+  font-size: 22px;
+  margin-bottom: 6px;
+  display: block;
+}
+
+/* KPI color themes */
+.kpi.total   { border-top: 4px solid #2563eb; } /* Blue */
+.kpi.total .num { color:#2563eb; }
+
+.kpi.available { border-top: 4px solid #16a34a; } /* Green */
+.kpi.available .num { color:#16a34a; }
+
+.kpi.duty { border-top: 4px solid #f59e0b; } /* Amber */
+.kpi.duty .num { color:#f59e0b; }
+
+.kpi.leave { border-top: 4px solid #dc2626; } /* Red */
+.kpi.leave .num { color:#dc2626; }
+
+/* Top controls */
+.controls { 
+  display:flex; 
+  gap:8px; 
+  flex-wrap:wrap; 
+  margin-bottom:12px; 
+}
+
+.controls input, .controls select {
+  flex:1 1 320px; 
+  max-width:520px; 
+  padding:9px 10px;
+  border:1px solid #cbd5e1; 
+  border-radius:6px; 
+  background:#fff;
+}
+
+.controls button { 
+  padding:9px 14px; 
+  border-radius:6px; 
+  border:none; 
+  color:#fff; 
+  cursor:pointer; 
+  font-weight: 500;
+}
+
+.btn-blue { background:#2563eb; } 
+.btn-green { background:#16a34a; } 
+.btn-dark { background:#111827; } 
+.btn-light { background:#fff; color:#111; border:1px solid #cbd5e1; }
+
+/* Table */
+.tablewrap { 
+  background:#fff; 
+  border:1px solid #e5e7eb; 
+  border-radius:10px; 
+  overflow-x:auto; 
+  box-shadow: 0 2px 6px rgba(0,0,0,0.05);
+}
+.table { 
+  width:100%; 
+  border-collapse:collapse; 
+  font-size:14px; 
+}
+.table th, .table td { 
+  padding:10px 14px; 
+  border-bottom:1px solid #e5e7eb; 
+  text-align:left; 
+}
+.table th { 
+  background:#f3f4f6; 
+  color:#374151; 
+  font-weight:600; 
+}
+.table tbody tr:hover { 
+  background:#f9fafb; 
+}
+
+.row-btn { 
+  padding:6px 10px; 
+  border:none; 
+  border-radius:6px; 
+  color:#fff; 
+  margin-right:6px; 
+  font-size:12px; 
+  cursor:pointer;
+}
+.row-btn.edit { background:#2563eb; } 
+.row-btn.del { background:#dc2626; } 
+.row-btn.view { background:#16a34a; }
+
+/* Simple form card (Add / Edit) */
+.form-card { 
+  background:#fff; 
+  border:1px solid #e5e7eb; 
+  border-radius:10px; 
+  padding:16px; 
+  max-width:680px; 
+  box-shadow: 0 2px 6px rgba(0,0,0,0.05);
+}
+.form-grid { 
+  display:grid; 
+  grid-template-columns:1fr 1fr; 
+  gap:12px; 
+}
+.form-grid input, .form-grid select { 
+  padding:9px 10px; 
+  border:1px solid #cbd5e1; 
+  border-radius:6px; 
+}
+.form-actions { 
+  margin-top:14px; 
+  display:flex; 
+  gap:8px; 
+}
+
+/* Page wrapper */
+.page {
+  padding: 20px;
+  min-height: 100vh;
+  background: #f9fafb;
+}
+
+.page h1 {
+  margin-bottom: 16px;
+  color: #111827;
+}
+
+/* Form card */
+.form-card {
+  background: #fff;
+  border: 1px solid #e5e7eb;
+  border-radius: 10px;
+  padding: 20px;
+  max-width: 700px;
+  margin-top: 20px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.05);
+}
+
+/* Grid layout */
+.form-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+}
+
+.form-grid input,
+.form-grid select {
+  padding: 10px 12px;
+  border: 1px solid #cbd5e1;
+  border-radius: 6px;
+  background: #fff;
+  font-size: 14px;
+}
+
+/* Buttons */
+.form-actions {
+  margin-top: 16px;
+  display: flex;
+  gap: 10px;
+}
+
+.btn-blue {
+  background: #2563eb;
+  color: #fff;
+  padding: 10px 16px;
+  border-radius: 6px;
+  border: none;
+  cursor: pointer;
+}
+
+.btn-light {
+  background: #fff;
+  color: #111;
+  border: 1px solid #cbd5e1;
+  padding: 10px 16px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.btn-blue:hover { background: #1d4ed8; }
+.btn-light:hover { background: #f3f4f6; }

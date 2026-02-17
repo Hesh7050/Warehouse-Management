@@ -1,0 +1,88 @@
+/* Sidebar Container */
+.sidebar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 220px;                /* sidebar width */
+  height: 100vh;
+  background: linear-gradient(180deg, #0a1938, #4338ca);
+  color: white;
+  display: flex;
+  flex-direction: column;
+  padding: 1rem 0;
+  box-shadow: 2px 0 8px rgba(0, 0, 0, 0.1);
+  z-index: 1000;
+}
+
+/* Sidebar Header */
+.sidebar h2 {
+  font-size: 22px;
+  font-weight: bold;
+  margin-bottom: 40px;
+  text-align: center;
+  letter-spacing: 1px;
+  color: #fff;
+}
+
+/* Nav Links */
+.sidebar-nav {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  flex: 1;
+}
+
+.sidebar-nav li {
+  margin: 0.5rem 0;
+}
+
+.sidebar-nav a {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  text-decoration: none;
+  color: rgba(255, 255, 255, 0.9);
+  padding: 0.75rem 1rem;
+  border-radius: 8px;
+  margin: 0 0.5rem;
+  font-size: 0.95rem;
+  font-weight: 500;
+  transition: background 0.2s, color 0.2s;
+}
+
+.sidebar-nav a:hover {
+  background: rgba(255, 255, 255, 0.2);
+  color: #fff;
+}
+
+.sidebar-nav a.active {
+  background: #fff;
+  color: #2563eb;
+  font-weight: 600;
+}
+
+/* Main Content Layout */
+.order-layout {
+  display: flex;
+  min-height: 100vh;
+}
+
+.order-content {
+  flex: 1;
+  margin-left: 220px;       /* offset for sidebar */
+  padding: 2rem;
+  background: #f9fafb;
+  min-height: 100vh;
+  transition: margin-left 0.3s ease;
+}
+
+/* Responsive: collapse sidebar */
+@media (max-width: 768px) {
+  .sidebar {
+    width: 180px;
+  }
+  .order-content {
+    margin-left: 180px;
+    padding: 1rem;
+  }
+}
